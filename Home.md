@@ -1,4 +1,6 @@
-**List of resources for Deep Learning in the earth sciences.**
+# List of resources for Deep Learning in the earth sciences.
+
+**Python libraries**
 
 Torchgeo - https://pytorch.org/blog/geospatial-deep-learning-with-torchgeo/
 
