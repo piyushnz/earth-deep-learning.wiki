@@ -5,7 +5,7 @@ Torchgeo - https://pytorch.org/blog/geospatial-deep-learning-with-torchgeo/
 RasterVision - https://rastervision.io/
 
 
-** Training resources **
+**Training resources**
 
 https://appliedsciences.nasa.gov/get-involved/training/english/arset-fundamentals-machine-learning-earth-science
 
